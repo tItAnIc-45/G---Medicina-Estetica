@@ -55,14 +55,14 @@ npm run preview
 | Logo e isotipo de pestaña | `public/favicon.svg` |
 | Imágenes editoriales y fotos reales | Carpeta `public/img/` |
 
-### Dónde reemplazar las imágenes placeholder por fotos reales
+### Dónde reemplazar las imágenes por tus propias fotos
 
-Todas las imágenes de portada, tratamientos y staff se encuentran en la carpeta **`public/img/`** en formato SVG editorial de ejemplo (`hero-clinica.svg`, `tratamiento-facial.svg`, `tratamiento-corporal.svg`, `tratamiento-laser.svg`, `staff-1.svg` a `staff-4.svg`).
+Todas las imágenes de portada, tratamientos y staff se encuentran en la carpeta **`public/img/`** en formato `.jpg` (`hero-clinica.jpg`, `tratamiento-facial.jpg`, `tratamiento-corporal.jpg`, `tratamiento-laser.jpg`, `staff-1.jpg` a `staff-4.jpg`).
 
-Para usar fotografías reales libres de derechos o propias de la clínica:
-1. Guarda tus imágenes optimizadas (`.webp` o `.jpg`) dentro de **`public/img/`**.
-2. Actualiza las rutas correspondientes en `src/data/siteConfig.js` (`hero.image`), `src/data/treatments.js` (`image`) y `src/data/staff.js` (`avatar`).
-3. Los contenedores ya cuentan con `object-fit: cover` y relación de aspecto fija (`aspect-ratio`) para evitar deformaciones.
+Para usar tus propias fotografías reales o libres de derechos:
+1. Guarda tus imágenes optimizadas (`.jpg` o `.webp`) dentro de **`public/img/`** (puedes sobrescribir los nombres existentes o usar nombres nuevos).
+2. Si cambias los nombres de archivo, actualiza las rutas correspondientes en `src/data/siteConfig.js` (`hero.image`), `src/data/treatments.js` (`image`) y `src/data/staff.js` (`avatar`).
+3. Los contenedores ya cuentan con `object-fit: cover`, encuadre superior para retratos (`object-position: center 18%`) y relación de aspecto fija (`aspect-ratio`) para evitar deformaciones.
 
 ### Cómo configurar WhatsApp y colores
 

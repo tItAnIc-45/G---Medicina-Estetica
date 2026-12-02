@@ -56,8 +56,8 @@ export const SITE_CONFIG = {
       "Evaluación médica previa en cada caso, aparatología con certificación sanitaria y seguimiento personalizado sin exageraciones.",
     primaryCta: "Solicitar evaluación (Demo)",
     secondaryCta: "Consultar por WhatsApp",
-    image: "/img/hero-clinica.svg",
-    imageAlt: "Ilustración editorial referencial de clínica estética Aurelia",
+    image: "/img/hero-clinica.jpg",
+    imageAlt: "Fotografía referencial del espacio clínico Aurelia Medicina Estética",
     highlights: [
       { label: "Enfoque clínico", value: "100% médico" },
       { label: "Protocolos", value: "A medida" },

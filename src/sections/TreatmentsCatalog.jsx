@@ -143,6 +143,7 @@ export function TreatmentsCatalog({
                       width="640"
                       height="420"
                       loading="lazy"
+                      decoding="async"
                     />
                   </div>
 

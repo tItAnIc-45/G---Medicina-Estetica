@@ -1,6 +1,6 @@
 /**
  * Staff médico ficticio de demostración.
- * Reemplaza nombres, especialidades, colegiaturas (CMP) y fotografías SVG por tu equipo real.
+ * Reemplaza nombres, especialidades, colegiaturas (CMP) y fotografías por tu equipo real.
  */
 export const STAFF_MEMBERS = [
   {
@@ -8,7 +8,7 @@ export const STAFF_MEMBERS = [
     name: "Dra. Valeria Rojas Mendoza",
     specialty: "Medicina Estética Facial",
     cmp: "CMP 00000 • Dato de ejemplo",
-    avatar: "/img/staff-1.svg",
+    avatar: "/img/staff-1.jpg",
     focus: "Bioestimulación dérmica y armonización conservadora",
     profile: {
       bio: "Perfil ficticio de demostración. En la versión final del cliente se describe aquí la trayectoria profesional verificable del médico tratante.",
@@ -22,7 +22,7 @@ export const STAFF_MEMBERS = [
     name: "Dr. Diego Montesinos Paredes",
     specialty: "Láser y Dermatología Estética",
     cmp: "CMP 00000 • Dato de ejemplo",
-    avatar: "/img/staff-2.svg",
+    avatar: "/img/staff-2.jpg",
     focus: "Protocolos láser de manchas, textura y fototipo latino",
     profile: {
       bio: "Perfil ficticio de demostración. Diseñado para mostrar la estructura de credenciales médicas verificables en un sitio Nivel 1.",
@@ -36,7 +36,7 @@ export const STAFF_MEMBERS = [
     name: "Dra. Camila Pinedo Salgado",
     specialty: "Rejuvenecimiento Integral",
     cmp: "CMP 00000 • Dato de ejemplo",
-    avatar: "/img/staff-3.svg",
+    avatar: "/img/staff-3.jpg",
     focus: "Peelings médicos, calidad de piel y prevención",
     profile: {
       bio: "Perfil ficticio de demostración. Sustituir por la reseña autorizada de la especialista de la clínica.",
@@ -50,7 +50,7 @@ export const STAFF_MEMBERS = [
     name: "Dr. Andrés Molina Quiroz",
     specialty: "Medicina Estética Corporal",
     cmp: "CMP 00000 • Dato de ejemplo",
-    avatar: "/img/staff-4.svg",
+    avatar: "/img/staff-4.jpg",
     focus: "Tecnología corporal no invasiva y firmeza cutánea",
     profile: {
       bio: "Perfil ficticio de demostración. Espacio reservado para presentar experiencia clínica y áreas de atención corporal.",

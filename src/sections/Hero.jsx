@@ -52,6 +52,8 @@ export function Hero() {
             className="hero__img"
             width="800"
             height="600"
+            loading="eager"
+            decoding="async"
           />
         </div>
       </div>

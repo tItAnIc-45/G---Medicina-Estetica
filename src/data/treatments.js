@@ -19,7 +19,7 @@ export const TREATMENTS = [
     category: "Facial",
     objective: "Rejuvenecimiento",
     duration: "45 min (referencial)",
-    image: "/img/tratamiento-facial.svg",
+    image: "/img/tratamiento-facial.jpg",
     summary:
       "Protocolo médico progresivo que favorece la firmeza y calidad dérmica respetando tus facciones naturales.",
     details: {
@@ -37,7 +37,7 @@ export const TREATMENTS = [
     category: "Facial",
     objective: "Manchas y Piel",
     duration: "35 min (referencial)",
-    image: "/img/tratamiento-facial.svg",
+    image: "/img/tratamiento-facial.jpg",
     summary:
       "Renovación controlada de capas superficiales para unificar el tono y atenuar hiperpigmentaciones.",
     details: {
@@ -55,7 +55,7 @@ export const TREATMENTS = [
     category: "Facial",
     objective: "Contorno",
     duration: "50 min (referencial)",
-    image: "/img/tratamiento-facial.svg",
+    image: "/img/tratamiento-facial.jpg",
     summary:
       "Equilibrio sutil de proporciones faciales mediante ácido hialurónico médico biocompatible y reabsorbible.",
     details: {
@@ -73,7 +73,7 @@ export const TREATMENTS = [
     category: "Corporal",
     objective: "Contorno",
     duration: "50 min (referencial)",
-    image: "/img/tratamiento-corporal.svg",
+    image: "/img/tratamiento-corporal.jpg",
     summary:
       "Calentamiento dérmico controlado no invasivo orientado a mejorar firmeza cutánea en abdomen, brazos o muslos.",
     details: {
@@ -91,7 +91,7 @@ export const TREATMENTS = [
     category: "Corporal",
     objective: "Rejuvenecimiento",
     duration: "60 min (referencial)",
-    image: "/img/tratamiento-corporal.svg",
+    image: "/img/tratamiento-corporal.jpg",
     summary:
       "Sesiones combinadas para mejorar textura cutánea y flacidez leve sin tiempo de incapacidad.",
     details: {
@@ -109,7 +109,7 @@ export const TREATMENTS = [
     category: "Láser",
     objective: "Manchas y Piel",
     duration: "40 min (referencial)",
-    image: "/img/tratamiento-laser.svg",
+    image: "/img/tratamiento-laser.jpg",
     summary:
       "Tecnología lumínica de precisión para textura irregular, poros dilatados y secuelas superficiales.",
     details: {
@@ -127,7 +127,7 @@ export const TREATMENTS = [
     category: "Láser",
     objective: "Rejuvenecimiento",
     duration: "35 min (referencial)",
-    image: "/img/tratamiento-laser.svg",
+    image: "/img/tratamiento-laser.jpg",
     summary:
       "Estimulación lumínica no ablativa orientada a devolver luminosidad y uniformidad sin descamación intensa.",
     details: {
@@ -145,7 +145,7 @@ export const TREATMENTS = [
     category: "Láser",
     objective: "Depilación",
     duration: "25–45 min (referencial)",
-    image: "/img/tratamiento-laser.svg",
+    image: "/img/tratamiento-laser.jpg",
     summary:
       "Reducción progresiva del vello con cabezal refrigerado para mayor confort y seguridad epidérmica.",
     details: {

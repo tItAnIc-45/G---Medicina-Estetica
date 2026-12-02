@@ -35,6 +35,7 @@ export function MedicalStaff() {
                   width="320"
                   height="320"
                   loading="lazy"
+                  decoding="async"
                 />
               </div>
 
@@ -70,9 +71,22 @@ export function MedicalStaff() {
       >
         {selectedDoctor ? (
           <>
-            <div className="treatment-card__meta">
-              <span className="badge badge--sage">{selectedDoctor.specialty}</span>
-              <span className="badge">{selectedDoctor.cmp}</span>
+            <div className="staff-modal__header">
+              <div className="staff-modal__avatar-wrap">
+                <img
+                  src={selectedDoctor.avatar}
+                  alt={selectedDoctor.name}
+                  className="staff-modal__avatar"
+                  width="320"
+                  height="320"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div className="treatment-card__meta">
+                <span className="badge badge--sage">{selectedDoctor.specialty}</span>
+                <span className="badge">{selectedDoctor.cmp}</span>
+              </div>
             </div>
 
             <div className="modal-block">
