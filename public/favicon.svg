@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Aurelia Medicina Estética">
+  <rect width="64" height="64" rx="16" fill="#2A6F68" />
+  <circle cx="32" cy="32" r="24" fill="none" stroke="#C5A059" stroke-width="1.5" opacity="0.85" />
+  <path d="M32 16 L45 46 H40.2 L37.1 38.6 H26.9 L23.8 46 H19 L32 16 Z M32 22.8 L28.4 34.4 H35.6 L32 22.8 Z" fill="#FAF9F6" />
+</svg>
