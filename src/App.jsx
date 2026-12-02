@@ -13,6 +13,7 @@ import { TreatmentsCatalog } from "@/sections/TreatmentsCatalog";
 export function App() {
   const [theme, setTheme] = useState("light");
   const [selectedCategory, setSelectedCategory] = useState("Todas");
+  const [selectedObjective, setSelectedObjective] = useState("Todos");
   const [preselectedTreatment, setPreselectedTreatment] = useState("");
 
   useEffect(() => {
@@ -21,6 +22,20 @@ export function App() {
 
   const handleToggleTheme = () => {
     setTheme((prev) => (prev === "light" ? "dark" : "light"));
+  };
+
+  const handleNavigateCategory = (categoryFilter) => {
+    setSelectedCategory(categoryFilter);
+    setSelectedObjective("Todos");
+    const isMobile = window.matchMedia("(max-width: 767px)").matches;
+    const targetId = isMobile ? "lista-tratamientos" : "tratamientos";
+
+    window.requestAnimationFrame(() => {
+      const target = document.getElementById(targetId);
+      if (target) {
+        target.scrollIntoView({ behavior: "smooth" });
+      }
+    });
   };
 
   const handleRequestEvaluation = (treatmentName) => {
@@ -36,7 +51,7 @@ export function App() {
       <Navbar
         theme={theme}
         onToggleTheme={handleToggleTheme}
-        onSelectCategory={setSelectedCategory}
+        onNavigateCategory={handleNavigateCategory}
       />
 
       <main>
@@ -44,6 +59,8 @@ export function App() {
         <TreatmentsCatalog
           selectedCategory={selectedCategory}
           onSelectCategory={setSelectedCategory}
+          selectedObjective={selectedObjective}
+          onSelectObjective={setSelectedObjective}
           onRequestEvaluation={handleRequestEvaluation}
         />
         <ProcessSteps />

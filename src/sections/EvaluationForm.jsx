@@ -256,67 +256,65 @@ export function EvaluationForm({ preselectedTreatment }) {
                   </div>
                 </div>
 
-                <div className="form-grid form-grid--two">
-                  <div className="form-field">
-                    <label htmlFor="eval-treatment" className="form-field__label">
-                      Tratamiento de interés *
-                    </label>
-                    <select
-                      id="eval-treatment"
-                      name="treatment"
-                      className={`form-input ${errors.treatment ? "form-input--error" : ""}`}
-                      value={formData.treatment}
-                      onChange={(event) =>
-                        handleFieldChange("treatment", event.target.value)
-                      }
-                      aria-invalid={Boolean(errors.treatment)}
-                    >
-                      <option value="">Selecciona una opción</option>
-                      {TREATMENT_GROUPS.map((group) => (
-                        <optgroup key={group.category} label={group.category}>
-                          {group.items.map((item) => (
-                            <option key={item.id} value={item.title}>
-                              {item.title}
-                            </option>
-                          ))}
-                        </optgroup>
-                      ))}
-                      <optgroup label="General">
-                        <option value="Orientación médica general">
-                          Orientación médica general
-                        </option>
+                <div className="form-field">
+                  <label htmlFor="eval-treatment" className="form-field__label">
+                    Tratamiento de interés *
+                  </label>
+                  <select
+                    id="eval-treatment"
+                    name="treatment"
+                    className={`form-input ${errors.treatment ? "form-input--error" : ""}`}
+                    value={formData.treatment}
+                    onChange={(event) =>
+                      handleFieldChange("treatment", event.target.value)
+                    }
+                    aria-invalid={Boolean(errors.treatment)}
+                  >
+                    <option value="">Selecciona una opción</option>
+                    {TREATMENT_GROUPS.map((group) => (
+                      <optgroup key={group.category} label={group.category}>
+                        {group.items.map((item) => (
+                          <option key={item.id} value={item.title}>
+                            {item.title}
+                          </option>
+                        ))}
                       </optgroup>
-                    </select>
-                    {errors.treatment ? (
-                      <span className="form-error">{errors.treatment}</span>
-                    ) : null}
-                  </div>
+                    ))}
+                    <optgroup label="General">
+                      <option value="Orientación médica general">
+                        Orientación médica general
+                      </option>
+                    </optgroup>
+                  </select>
+                  {errors.treatment ? (
+                    <span className="form-error">{errors.treatment}</span>
+                  ) : null}
+                </div>
 
-                  <div className="form-field">
-                    <label htmlFor="eval-timeSlot" className="form-field__label">
-                      Franja horaria preferida *
-                    </label>
-                    <select
-                      id="eval-timeSlot"
-                      name="timeSlot"
-                      className={`form-input ${errors.timeSlot ? "form-input--error" : ""}`}
-                      value={formData.timeSlot}
-                      onChange={(event) =>
-                        handleFieldChange("timeSlot", event.target.value)
-                      }
-                      aria-invalid={Boolean(errors.timeSlot)}
-                    >
-                      <option value="">Selecciona una franja</option>
-                      {SITE_CONFIG.timeSlots.map((slot) => (
-                        <option key={slot} value={slot}>
-                          {slot}
-                        </option>
-                      ))}
-                    </select>
-                    {errors.timeSlot ? (
-                      <span className="form-error">{errors.timeSlot}</span>
-                    ) : null}
-                  </div>
+                <div className="form-field">
+                  <label htmlFor="eval-timeSlot" className="form-field__label">
+                    Franja horaria preferida *
+                  </label>
+                  <select
+                    id="eval-timeSlot"
+                    name="timeSlot"
+                    className={`form-input ${errors.timeSlot ? "form-input--error" : ""}`}
+                    value={formData.timeSlot}
+                    onChange={(event) =>
+                      handleFieldChange("timeSlot", event.target.value)
+                    }
+                    aria-invalid={Boolean(errors.timeSlot)}
+                  >
+                    <option value="">Selecciona una franja</option>
+                    {SITE_CONFIG.timeSlots.map((slot) => (
+                      <option key={slot} value={slot}>
+                        {slot}
+                      </option>
+                    ))}
+                  </select>
+                  {errors.timeSlot ? (
+                    <span className="form-error">{errors.timeSlot}</span>
+                  ) : null}
                 </div>
 
                 <div className="form-field">

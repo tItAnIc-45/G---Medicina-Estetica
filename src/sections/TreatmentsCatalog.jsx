@@ -13,9 +13,10 @@ import {
 export function TreatmentsCatalog({
   selectedCategory,
   onSelectCategory,
+  selectedObjective,
+  onSelectObjective,
   onRequestEvaluation,
 }) {
-  const [selectedObjective, setSelectedObjective] = useState("Todos");
   const [activeTreatment, setActiveTreatment] = useState(null);
 
   const filteredTreatments = TREATMENTS.filter((item) => {
@@ -28,8 +29,11 @@ export function TreatmentsCatalog({
 
   const handleResetFilters = () => {
     onSelectCategory("Todas");
-    setSelectedObjective("Todos");
+    onSelectObjective("Todos");
   };
+
+  const hasActiveFilter =
+    selectedCategory !== "Todas" || selectedObjective !== "Todos";
 
   return (
     <section id="tratamientos" className="section section--sand">
@@ -83,7 +87,7 @@ export function TreatmentsCatalog({
                     selectedObjective === objective ? "filter-pill--active" : ""
                   }`}
                   aria-pressed={selectedObjective === objective}
-                  onClick={() => setSelectedObjective(objective)}
+                  onClick={() => onSelectObjective(objective)}
                 >
                   {objective}
                 </button>
@@ -92,64 +96,85 @@ export function TreatmentsCatalog({
           </div>
         </div>
 
-        {filteredTreatments.length === 0 ? (
-          <div className="empty-state">
-            <p>
-              No hay tratamientos de ejemplo que combinen{" "}
-              <strong>{selectedCategory}</strong> con{" "}
-              <strong>{selectedObjective}</strong>.
-            </p>
-            <button
-              type="button"
-              className="btn btn--outline btn--sm"
-              onClick={handleResetFilters}
-            >
-              Ver todos los tratamientos
-            </button>
-          </div>
-        ) : (
-          <div className="treatments-grid">
-            {filteredTreatments.map((item) => (
-              <article key={item.id} className="treatment-card">
-                <div className="treatment-card__media">
-                  <img
-                    src={item.image}
-                    alt={item.title}
-                    className="treatment-card__img"
-                    width="640"
-                    height="420"
-                    loading="lazy"
-                  />
-                </div>
+        <div id="lista-tratamientos" className="treatments-results">
+          <div className="results-bar" aria-live="polite">
+            <span className="results-bar__text">
+              Mostrando <strong>{filteredTreatments.length}</strong>{" "}
+              {filteredTreatments.length === 1 ? "tratamiento" : "tratamientos"}
+              {selectedCategory !== "Todas" ? ` • ${selectedCategory}` : ""}
+              {selectedObjective !== "Todos" ? ` • ${selectedObjective}` : ""}
+            </span>
 
-                <div className="treatment-card__body">
-                  <div className="treatment-card__meta">
-                    <span className="badge badge--sage">{item.category}</span>
-                    <span className="badge">{item.objective}</span>
+            {hasActiveFilter ? (
+              <button
+                type="button"
+                className="results-bar__reset"
+                onClick={handleResetFilters}
+              >
+                Ver todos
+              </button>
+            ) : null}
+          </div>
+
+          {filteredTreatments.length === 0 ? (
+            <div className="empty-state">
+              <p>
+                No hay tratamientos de ejemplo que combinen{" "}
+                <strong>{selectedCategory}</strong> con{" "}
+                <strong>{selectedObjective}</strong>.
+              </p>
+              <button
+                type="button"
+                className="btn btn--outline btn--sm"
+                onClick={handleResetFilters}
+              >
+                Ver todos los tratamientos
+              </button>
+            </div>
+          ) : (
+            <div className="treatments-grid">
+              {filteredTreatments.map((item) => (
+                <article key={item.id} className="treatment-card">
+                  <div className="treatment-card__media">
+                    <img
+                      src={item.image}
+                      alt={item.title}
+                      className="treatment-card__img"
+                      width="640"
+                      height="420"
+                      loading="lazy"
+                    />
                   </div>
 
-                  <h3 className="treatment-card__title">{item.title}</h3>
-                  <p className="treatment-card__summary">{item.summary}</p>
+                  <div className="treatment-card__body">
+                    <div className="treatment-card__meta">
+                      <span className="badge badge--sage">{item.category}</span>
+                      <span className="badge">{item.objective}</span>
+                    </div>
 
-                  <div className="treatment-card__footer">
-                    <span className="treatment-card__duration">
-                      <Clock size={14} aria-hidden="true" />
-                      {item.duration}
-                    </span>
-                    <button
-                      type="button"
-                      className="btn btn--outline btn--sm"
-                      onClick={() => setActiveTreatment(item)}
-                    >
-                      <Eye size={14} aria-hidden="true" />
-                      Ver detalles
-                    </button>
+                    <h3 className="treatment-card__title">{item.title}</h3>
+                    <p className="treatment-card__summary">{item.summary}</p>
+
+                    <div className="treatment-card__footer">
+                      <span className="treatment-card__duration">
+                        <Clock size={14} aria-hidden="true" />
+                        {item.duration}
+                      </span>
+                      <button
+                        type="button"
+                        className="btn btn--outline btn--sm"
+                        onClick={() => setActiveTreatment(item)}
+                      >
+                        <Eye size={14} aria-hidden="true" />
+                        Ver detalles
+                      </button>
+                    </div>
                   </div>
-                </div>
-              </article>
-            ))}
-          </div>
-        )}
+                </article>
+              ))}
+            </div>
+          )}
+        </div>
       </div>
 
       <Modal

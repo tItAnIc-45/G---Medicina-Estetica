@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ChevronDown, Menu, MessageCircle, Moon, Sun, X } from "lucide-react";
 import { buildWhatsAppUrl, SITE_CONFIG } from "@/data/siteConfig";
 
@@ -6,10 +6,73 @@ import { buildWhatsAppUrl, SITE_CONFIG } from "@/data/siteConfig";
  * Barra de navegación superior con soporte desktop, selector de tema claro/oscuro
  * y menú hamburguesa móvil con desplegables suaves y botón claro para cerrar.
  */
-export function Navbar({ theme, onToggleTheme, onSelectCategory }) {
+export function Navbar({ theme, onToggleTheme, onNavigateCategory }) {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [openMobileSubmenu, setOpenMobileSubmenu] = useState(true);
   const [desktopDropdownOpen, setDesktopDropdownOpen] = useState(false);
+
+  const dropdownRef = useRef(null);
+  const closeTimerRef = useRef(null);
+  const hoverOpenedAtRef = useRef(0);
+
+  const clearCloseTimer = () => {
+    if (closeTimerRef.current) {
+      window.clearTimeout(closeTimerRef.current);
+      closeTimerRef.current = null;
+    }
+  };
+
+  const handleDropdownMouseEnter = () => {
+    clearCloseTimer();
+    if (!desktopDropdownOpen) {
+      hoverOpenedAtRef.current = Date.now();
+      setDesktopDropdownOpen(true);
+    }
+  };
+
+  const handleDropdownMouseLeave = () => {
+    clearCloseTimer();
+    closeTimerRef.current = window.setTimeout(() => {
+      setDesktopDropdownOpen(false);
+    }, 150);
+  };
+
+  const handleDropdownButtonClick = () => {
+    clearCloseTimer();
+    if (Date.now() - hoverOpenedAtRef.current < 350) {
+      return;
+    }
+    setDesktopDropdownOpen((prev) => !prev);
+  };
+
+  useEffect(() => {
+    return () => clearCloseTimer();
+  }, []);
+
+  useEffect(() => {
+    if (!desktopDropdownOpen) return undefined;
+
+    const handlePointerDown = (event) => {
+      if (dropdownRef.current && !dropdownRef.current.contains(event.target)) {
+        clearCloseTimer();
+        setDesktopDropdownOpen(false);
+      }
+    };
+
+    const handleEsc = (event) => {
+      if (event.key === "Escape") {
+        clearCloseTimer();
+        setDesktopDropdownOpen(false);
+      }
+    };
+
+    window.addEventListener("pointerdown", handlePointerDown);
+    window.addEventListener("keydown", handleEsc);
+    return () => {
+      window.removeEventListener("pointerdown", handlePointerDown);
+      window.removeEventListener("keydown", handleEsc);
+    };
+  }, [desktopDropdownOpen]);
 
   useEffect(() => {
     if (!mobileOpen) return undefined;
@@ -23,11 +86,14 @@ export function Navbar({ theme, onToggleTheme, onSelectCategory }) {
   }, [mobileOpen]);
 
   const handleNavigate = (href, categoryFilter) => {
-    if (categoryFilter && onSelectCategory) {
-      onSelectCategory(categoryFilter);
-    }
+    clearCloseTimer();
     setMobileOpen(false);
     setDesktopDropdownOpen(false);
+
+    if (categoryFilter && onNavigateCategory) {
+      onNavigateCategory(categoryFilter);
+      return;
+    }
 
     if (href) {
       const target = document.querySelector(href);
@@ -71,14 +137,16 @@ export function Navbar({ theme, onToggleTheme, onSelectCategory }) {
               item.children ? (
                 <div
                   key={item.id}
+                  ref={dropdownRef}
                   className="navbar__dropdown"
-                  onMouseLeave={() => setDesktopDropdownOpen(false)}
+                  onMouseEnter={handleDropdownMouseEnter}
+                  onMouseLeave={handleDropdownMouseLeave}
                 >
                   <button
                     type="button"
                     className="navbar__link"
                     aria-expanded={desktopDropdownOpen}
-                    onClick={() => setDesktopDropdownOpen((prev) => !prev)}
+                    onClick={handleDropdownButtonClick}
                   >
                     {item.label}
                     <ChevronDown size={15} aria-hidden="true" />

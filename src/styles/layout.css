@@ -112,6 +112,15 @@
   z-index: 50;
 }
 
+.navbar__dropdown-menu::before {
+  content: "";
+  position: absolute;
+  top: -0.65rem;
+  left: 0;
+  right: 0;
+  height: 0.65rem;
+}
+
 .navbar__dropdown-item {
   width: 100%;
   text-align: left;
