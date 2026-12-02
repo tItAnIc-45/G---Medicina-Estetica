@@ -50,7 +50,7 @@ export const SITE_CONFIG = {
   ],
 
   hero: {
-    eyebrow: "Seguridad médica • Protocolos certificados",
+    eyebrow: "ATENCIÓN POR MÉDICOS ESPECIALISTAS • ENFOQUE NATURAL",
     title: "Medicina estética responsable para resultados naturales y armónicos",
     subtitle:
       "Evaluación médica previa en cada caso, aparatología con certificación sanitaria y seguimiento personalizado sin exageraciones.",
@@ -59,9 +59,9 @@ export const SITE_CONFIG = {
     image: "/img/hero-clinica.jpg",
     imageAlt: "Fotografía referencial del espacio clínico Aurelia Medicina Estética",
     highlights: [
-      { label: "Enfoque clínico", value: "100% médico" },
-      { label: "Protocolos", value: "A medida" },
-      { label: "Tecnología", value: "Certificada" },
+      { value: "Médicos colegiados", label: "Evaluación previa en cada caso" },
+      { value: "Planes a tu medida", label: "Resultados sutiles y progresivos" },
+      { value: "Tecnología médica", label: "Equipos con respaldo sanitario" },
     ],
   },
 

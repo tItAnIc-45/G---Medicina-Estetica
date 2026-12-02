@@ -57,7 +57,10 @@ npm run preview
 
 ### Dónde reemplazar las imágenes por tus propias fotos
 
-Todas las imágenes de portada, tratamientos y staff se encuentran en la carpeta **`public/img/`** en formato `.jpg` (`hero-clinica.jpg`, `tratamiento-facial.jpg`, `tratamiento-corporal.jpg`, `tratamiento-laser.jpg`, `staff-1.jpg` a `staff-4.jpg`).
+Todas las imágenes de portada, tratamientos y staff se encuentran en la carpeta **`public/img/`** en formato `.jpg` (13 archivos únicos):
+- **Portada:** `hero-clinica.jpg`
+- **Tratamientos:** `tratamiento-colageno.jpg`, `tratamiento-facial.jpg`, `tratamiento-armonizacion.jpg`, `tratamiento-radiofrecuencia.jpg`, `tratamiento-corporal.jpg`, `tratamiento-laser.jpg`, `tratamiento-fotorejuvenecimiento.jpg` y `tratamiento-depilacion.jpg`
+- **Staff médico:** `staff-1.jpg` a `staff-4.jpg`
 
 Para usar tus propias fotografías reales o libres de derechos:
 1. Guarda tus imágenes optimizadas (`.jpg` o `.webp`) dentro de **`public/img/`** (puedes sobrescribir los nombres existentes o usar nombres nuevos).

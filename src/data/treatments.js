@@ -19,7 +19,7 @@ export const TREATMENTS = [
     category: "Facial",
     objective: "Rejuvenecimiento",
     duration: "45 min (referencial)",
-    image: "/img/tratamiento-facial.jpg",
+    image: "/img/tratamiento-colageno.jpg",
     summary:
       "Protocolo médico progresivo que favorece la firmeza y calidad dérmica respetando tus facciones naturales.",
     details: {
@@ -55,7 +55,7 @@ export const TREATMENTS = [
     category: "Facial",
     objective: "Contorno",
     duration: "50 min (referencial)",
-    image: "/img/tratamiento-facial.jpg",
+    image: "/img/tratamiento-armonizacion.jpg",
     summary:
       "Equilibrio sutil de proporciones faciales mediante ácido hialurónico médico biocompatible y reabsorbible.",
     details: {
@@ -73,7 +73,7 @@ export const TREATMENTS = [
     category: "Corporal",
     objective: "Contorno",
     duration: "50 min (referencial)",
-    image: "/img/tratamiento-corporal.jpg",
+    image: "/img/tratamiento-radiofrecuencia.jpg",
     summary:
       "Calentamiento dérmico controlado no invasivo orientado a mejorar firmeza cutánea en abdomen, brazos o muslos.",
     details: {
@@ -127,7 +127,7 @@ export const TREATMENTS = [
     category: "Láser",
     objective: "Rejuvenecimiento",
     duration: "35 min (referencial)",
-    image: "/img/tratamiento-laser.jpg",
+    image: "/img/tratamiento-fotorejuvenecimiento.jpg",
     summary:
       "Estimulación lumínica no ablativa orientada a devolver luminosidad y uniformidad sin descamación intensa.",
     details: {
@@ -145,7 +145,7 @@ export const TREATMENTS = [
     category: "Láser",
     objective: "Depilación",
     duration: "25–45 min (referencial)",
-    image: "/img/tratamiento-laser.jpg",
+    image: "/img/tratamiento-depilacion.jpg",
     summary:
       "Reducción progresiva del vello con cabezal refrigerado para mayor confort y seguridad epidérmica.",
     details: {
