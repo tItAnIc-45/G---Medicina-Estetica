@@ -336,9 +336,11 @@
   transition: background-color var(--transition-fast), transform var(--transition-fast);
 }
 
-.floating-wa:hover {
-  background-color: var(--color-whatsapp-hover);
-  transform: translateY(-2px);
+@media (hover: hover) {
+  .floating-wa:hover {
+    background-color: var(--color-whatsapp-hover);
+    transform: translateY(-2px);
+  }
 }
 
 /* Footer con reserva inferior obligatoria para que el botón flotante nunca tape contenido */
@@ -433,5 +435,18 @@
   .floating-wa {
     right: 1.35rem;
     bottom: 1.35rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .floating-wa,
+  .mobile-drawer,
+  .mobile-backdrop,
+  .mobile-drawer__submenu {
+    transition: none;
+  }
+
+  .floating-wa:hover {
+    transform: none;
   }
 }

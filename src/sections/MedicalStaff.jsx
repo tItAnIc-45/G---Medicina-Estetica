@@ -36,6 +36,11 @@ export function MedicalStaff() {
                   height="320"
                   loading="lazy"
                   decoding="async"
+                  style={{
+                    "--avatar-pos": member.imagePosition,
+                    "--avatar-origin": member.imageOrigin,
+                    "--avatar-scale": member.imageScale,
+                  }}
                 />
               </div>
 
@@ -81,6 +86,11 @@ export function MedicalStaff() {
                   height="320"
                   loading="lazy"
                   decoding="async"
+                  style={{
+                    "--avatar-pos": selectedDoctor.imagePosition,
+                    "--avatar-origin": selectedDoctor.imageOrigin,
+                    "--avatar-scale": selectedDoctor.imageScale,
+                  }}
                 />
               </div>
               <div className="treatment-card__meta">

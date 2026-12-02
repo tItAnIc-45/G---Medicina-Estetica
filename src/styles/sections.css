@@ -193,6 +193,7 @@
   overflow: hidden;
   box-shadow: var(--shadow-sm);
   min-width: 0;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
 .treatment-card__media {
@@ -206,6 +207,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  transition: transform 0.25s ease;
 }
 
 .treatment-card__body {
@@ -276,6 +278,7 @@
   border-radius: var(--radius-md);
   padding: 1.35rem;
   box-shadow: var(--shadow-sm);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
 .step-card__top {
@@ -321,6 +324,7 @@
   flex-direction: column;
   gap: 0.7rem;
   box-shadow: var(--shadow-sm);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
 .promo-card__title {
@@ -376,6 +380,7 @@
   align-items: center;
   box-shadow: var(--shadow-sm);
   min-width: 0;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
 .staff-card__avatar-wrap {
@@ -392,7 +397,10 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 18%;
+  object-position: var(--avatar-pos, center 18%);
+  transform-origin: var(--avatar-origin, center 18%);
+  transform: scale(var(--avatar-scale, 1));
+  transition: transform 0.25s ease;
 }
 
 .staff-modal__header {
@@ -415,7 +423,9 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 18%;
+  object-position: var(--avatar-pos, center 18%);
+  transform-origin: var(--avatar-origin, center 18%);
+  transform: scale(var(--avatar-scale, 1));
 }
 
 .staff-card__name {
@@ -755,5 +765,52 @@ select.form-input {
 
   .eval-layout {
     grid-template-columns: 0.85fr 1.15fr;
+  }
+}
+
+@media (hover: hover) {
+  .treatment-card:hover,
+  .step-card:hover,
+  .promo-card:hover,
+  .staff-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--border-strong);
+  }
+
+  .treatment-card:hover .treatment-card__img {
+    transform: scale(1.04);
+  }
+
+  .staff-card:hover .staff-card__avatar {
+    transform: scale(calc(var(--avatar-scale, 1) + 0.04));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .treatment-card,
+  .step-card,
+  .promo-card,
+  .staff-card,
+  .treatment-card__img,
+  .staff-card__avatar,
+  .faq-item__icon,
+  .faq-item__panel {
+    transition: none;
+  }
+
+  .treatment-card:hover,
+  .step-card:hover,
+  .promo-card:hover,
+  .staff-card:hover {
+    transform: none;
+  }
+
+  .treatment-card:hover .treatment-card__img {
+    transform: none;
+  }
+
+  .staff-card:hover .staff-card__avatar {
+    transform: scale(var(--avatar-scale, 1));
   }
 }

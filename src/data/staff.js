@@ -9,6 +9,9 @@ export const STAFF_MEMBERS = [
     specialty: "Medicina Estética Facial",
     cmp: "CMP 00000 • Dato de ejemplo",
     avatar: "/img/staff-1.jpg",
+    imagePosition: "80% 18%",
+    imageOrigin: "center 4%",
+    imageScale: 1.32,
     focus: "Bioestimulación dérmica y armonización conservadora",
     profile: {
       bio: "Perfil ficticio de demostración. En la versión final del cliente se describe aquí la trayectoria profesional verificable del médico tratante.",
@@ -23,6 +26,9 @@ export const STAFF_MEMBERS = [
     specialty: "Láser y Dermatología Estética",
     cmp: "CMP 00000 • Dato de ejemplo",
     avatar: "/img/staff-2.jpg",
+    imagePosition: "center 68%",
+    imageOrigin: "center 12%",
+    imageScale: 1.25,
     focus: "Protocolos láser de manchas, textura y fototipo latino",
     profile: {
       bio: "Perfil ficticio de demostración. Diseñado para mostrar la estructura de credenciales médicas verificables en un sitio Nivel 1.",
@@ -37,6 +43,9 @@ export const STAFF_MEMBERS = [
     specialty: "Rejuvenecimiento Integral",
     cmp: "CMP 00000 • Dato de ejemplo",
     avatar: "/img/staff-3.jpg",
+    imagePosition: "46% 18%",
+    imageOrigin: "center 4%",
+    imageScale: 1.32,
     focus: "Peelings médicos, calidad de piel y prevención",
     profile: {
       bio: "Perfil ficticio de demostración. Sustituir por la reseña autorizada de la especialista de la clínica.",
@@ -51,6 +60,9 @@ export const STAFF_MEMBERS = [
     specialty: "Medicina Estética Corporal",
     cmp: "CMP 00000 • Dato de ejemplo",
     avatar: "/img/staff-4.jpg",
+    imagePosition: "center 18%",
+    imageOrigin: "center 18%",
+    imageScale: 1,
     focus: "Tecnología corporal no invasiva y firmeza cutánea",
     profile: {
       bio: "Perfil ficticio de demostración. Espacio reservado para presentar experiencia clínica y áreas de atención corporal.",
