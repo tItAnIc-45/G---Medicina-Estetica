@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { ChevronDown, Menu, MessageCircle, Moon, Sun, X } from "lucide-react";
+import { BrandMark } from "@/components/BrandMark";
 import { buildWhatsAppUrl, SITE_CONFIG } from "@/data/siteConfig";
 
 /**
@@ -119,13 +120,7 @@ export function Navbar({ theme, onToggleTheme, onNavigateCategory }) {
               handleNavigate("#inicio");
             }}
           >
-            <img
-              src="/favicon.svg"
-              alt=""
-              width="36"
-              height="36"
-              className="navbar__logo"
-            />
+            <BrandMark className="navbar__logo" />
             <span className="navbar__brand-text">
               <span className="navbar__name">{SITE_CONFIG.brand.name}</span>
               <span className="navbar__tagline">{SITE_CONFIG.brand.tagline}</span>

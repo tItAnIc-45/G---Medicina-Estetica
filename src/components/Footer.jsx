@@ -1,3 +1,4 @@
+import { BrandMark } from "@/components/BrandMark";
 import { SITE_CONFIG } from "@/data/siteConfig";
 
 /**
@@ -20,7 +21,13 @@ export function Footer() {
       <div className="container">
         <div className="footer__grid">
           <div>
-            <p className="footer__brand">{SITE_CONFIG.brand.name}</p>
+            <div className="footer__brand-row">
+              <BrandMark className="footer__logo" />
+              <div>
+                <p className="footer__brand">{SITE_CONFIG.brand.name}</p>
+                <p className="footer__tagline">{SITE_CONFIG.brand.tagline}</p>
+              </div>
+            </div>
             <p className="footer__text">{SITE_CONFIG.brand.demoNotice}</p>
             <p className="footer__text">
               <strong>Teléfono ({SITE_CONFIG.contact.dataDisclaimer}):</strong>{" "}

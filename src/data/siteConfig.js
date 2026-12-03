@@ -4,8 +4,8 @@
  */
 export const SITE_CONFIG = {
   brand: {
-    name: "Aurelia Medicina Estética",
-    shortName: "Aurelia",
+    name: "Ahri Clinic",
+    shortName: "Ahri Clinic",
     tagline: "Medicina Estética & Láser",
     demoBadge: "Plantilla Demo • Nivel 1 Personalizable",
     demoNotice:
@@ -13,11 +13,11 @@ export const SITE_CONFIG = {
   },
 
   contact: {
-    email: "contacto@ejemplo-aurelia.pe",
+    email: "contacto@ahriclinic.demo",
     phoneDisplay: "+51 900 000 000",
     whatsappNumber: "51900000000", // Número ficticio de ejemplo (código de país + número sin +)
     whatsappPrefill:
-      "Hola, estoy probando la plantilla demo de Aurelia Medicina Estética y deseo información referencial sobre una evaluación.",
+      "Hola, estoy probando la plantilla demo de Ahri Clinic y deseo información referencial sobre una evaluación.",
     address: "Av. Ejemplo Clínico 123, Of. 402 — Distrito Referencial, Lima",
     coverageNote:
       "Sede y cobertura ficticias de demostración. Reemplaza esta dirección por la ubicación real de tu consultorio.",
@@ -57,7 +57,7 @@ export const SITE_CONFIG = {
     primaryCta: "Solicitar evaluación (Demo)",
     secondaryCta: "Consultar por WhatsApp",
     image: "/img/hero-clinica.jpg",
-    imageAlt: "Fotografía referencial del espacio clínico Aurelia Medicina Estética",
+    imageAlt: "Fotografía referencial del espacio clínico Ahri Clinic",
     highlights: [
       { value: "Médicos colegiados", label: "Evaluación previa en cada caso" },
       { value: "Planes a tu medida", label: "Resultados sutiles y progresivos" },

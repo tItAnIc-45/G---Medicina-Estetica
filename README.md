@@ -1,4 +1,4 @@
-# Aurelia Medicina Estética — Plantilla Web Nivel 1 (Web Promocional)
+# Ahri Clinic — Plantilla Web Nivel 1 (Web Promocional)
 
 Plantilla web comercial **Nivel 1 (Web Promocional)** diseñada para clínicas y consultorios de **Medicina Estética**, construida con React + Vite bajo criterios *mobile-first*, accesibilidad y seguridad web básica.
 
@@ -76,9 +76,9 @@ Para usar tus propias fotografías reales o libres de derechos:
 
 ## 4. Listado de datos de ejemplo que debes reemplazar antes de publicar
 
-- **Nombre de marca:** `Aurelia Medicina Estética` (`src/data/siteConfig.js`).
+- **Nombre de marca:** `Ahri Clinic` (`src/data/siteConfig.js`).
 - **Teléfono y WhatsApp:** `+51 900 000 000` / `51900000000` (`src/data/siteConfig.js`).
-- **Correo electrónico:** `contacto@ejemplo-aurelia.pe` (`src/data/siteConfig.js`).
+- **Correo electrónico:** `contacto@ahriclinic.demo` (`src/data/siteConfig.js`).
 - **Dirección y cobertura:** `Av. Ejemplo Clínico 123, Of. 402 — Distrito Referencial, Lima` (`src/data/siteConfig.js`).
 - **Médicos y colegiaturas:** Todos los nombres y registros `CMP 00000 • Dato de ejemplo` (`src/data/staff.js`).
 - **Precios promocionales:** `S/ 320`, `S/ 450`, `S/ 890` marcados como referenciales (`src/data/treatments.js`).
